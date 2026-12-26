@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **`spotpython` is no longer maintained and has been superseded by [`spotoptim`](https://github.com/sequential-parameter-optimization/spotoptim).**
+>
+> - **Install:** `pip install spotoptim` ([PyPI](https://pypi.org/project/spotoptim/))
+> - **Cookbook & Tutorials:** [https://sequential-parameter-optimization.github.io/spotoptim-cookbook/](https://sequential-parameter-optimization.github.io/spotoptim-cookbook/)
+> - **API Documentation:** [https://sequential-parameter-optimization.github.io/spotoptim/](https://sequential-parameter-optimization.github.io/spotoptim/)
+> - **Source Code:** [https://github.com/sequential-parameter-optimization/spotoptim](https://github.com/sequential-parameter-optimization/spotoptim)
+>
+> This repository and PyPI package are kept archived for reproducibility only.
+
+---
+
 <p align="left">
   <img height="200" src="img/spotLogo.png" alt="spot_logo">
 </p>
